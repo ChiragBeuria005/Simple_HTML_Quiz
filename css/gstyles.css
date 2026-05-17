@@ -1,0 +1,52 @@
+.r {
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.7)), url(../img/3rd.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-attachment: fixed;
+}
+
+.btn {
+    width: 110px; 
+    height: 45 px;
+}
+
+h1 {
+    font-size: 90px;
+}
+
+h5 {
+    font-size: 35px;
+}
+ul{
+    list-style-type: none;
+}
+.re{
+    color: rgb(255, 255, 255);
+    text-align: left;
+}
+.res{
+    color: rgb(217, 255, 0);
+    text-align: center;
+}
+.option-container {
+    margin-left: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+
+.option-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.option {
+    width: 55%;
+    margin: 30px;
+}
